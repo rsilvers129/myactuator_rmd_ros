@@ -1,0 +1,9 @@
+<library path="zeroerr_rmd_hardware">
+  <class name="zeroerr_rmd_hardware/ZeroErrRmdHardwareInterface"
+         type="zeroerr_rmd_hardware::ZeroErrRmdHardwareInterface"
+         base_class_type="hardware_interface::ActuatorInterface">
+    <description>
+      ros2_control hardware interface for the ZeroErr RMD-X-series
+    </description>
+  </class>
+</library>

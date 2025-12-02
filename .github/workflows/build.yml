@@ -22,12 +22,12 @@ jobs:
       run:
         shell: bash
     steps:
-      - name: Clone myactuator_rmd
+      - name: Clone zeroerr_rmd
         run: |
           mkdir -p ~/colcon_ws/src
           cd ~/colcon_ws/src
-          git clone https://github.com/2b-t/myactuator_rmd.git
-          git clone https://github.com/2b-t/myactuator_rmd_ros.git
+          git clone https://github.com/2b-t/zeroerr_rmd.git
+          git clone https://github.com/2b-t/zeroerr_rmd_ros.git
       - name: Install dependencies
         run: |
           cd ~/colcon_ws
